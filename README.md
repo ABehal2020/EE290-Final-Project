@@ -4,6 +4,8 @@
 
 We compared seven decoders on the held-out recordings from BCI Competition IV Dataset 4. Offline, the GRU tracked finger movement more closely than ridge regression (mean Pearson *r* of 0.596 versus 0.442). In a simulated finger-selection task using causal high gamma, ridge completed 85% of trials and the GRU completed 70%. The participants never saw the simulated hand.
 
+![VirtualHand](report/figures/07_virtual_hand.gif)
+
 ## Reproduce the report
 
 With Git, [Git LFS](https://git-lfs.com/) and [uv](https://docs.astral.sh/uv/) installed, run the following from a terminal.
